@@ -20,9 +20,4 @@ With that in mind, we had a robot with 3 states that tried to keep as much forwa
 We also threw in a little bit of music for the added aesthetic, who wouldn't like to chase around a robot playing the Benny Hill's Theme? 
 
 ### Results:
-Our evasion bot worked extremely well as once it starts moving, its hard for the other bots to catch up since it dosn't lose much speed while turning. Also it hugs the wall really hard making the other robots detect the wall as the closet object and lost sight of our bot. 
-
-
-### Conclusion:
-
-
+Our evasion bot worked extremely well as once it starts moving, its hard for the other bots to catch up since it dosn't lose much speed while turning. Also it hugs the wall really hard making the other robots detect the wall as the closet object and lost sight of our bot. Therefore I would like to believe our robot was extremely successful.
