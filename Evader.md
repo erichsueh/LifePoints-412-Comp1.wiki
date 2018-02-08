@@ -7,7 +7,7 @@ To have a robot capable of wandering around the room in a safe and controlled ma
 We're given a robot part of the TurtleBot 2 Family, specifically the TurtleBot2
 
 ![](http://www.turtlebot.com/assets/images/turtlebot_family.png)
-
+However, we shrunk the base down until it's only one layer, for both the camera and the laptop to sit on top of.
 
 ### Hypothesis:
 
